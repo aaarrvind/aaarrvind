@@ -1,203 +1,95 @@
-
-
-
-<!-- ============================================================
-  GitHub Profile README
-  1. Create a repo named EXACTLY your username (e.g. github.com/janedoe/janedoe)
-  2. Make it Public, add this file as README.md
-  3. Find & replace:  YOUR_USERNAME  ->  your GitHub username
-  4. Edit the text, links and skills to match you
-============================================================ -->
-
-<!-- Banner -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%2C%20I'm%20YOUR%20NAME&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Developer%20%E2%80%A2%20Builder%20%E2%80%A2%20Lifelong%20Learner&descAlignY=58&descSize=18" alt="banner" />
-
-<!-- Animated typing intro -->
-<div align="center">
-  <a href="https://github.com/YOUR_USERNAME">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Full-Stack+Developer;Open+Source+Enthusiast;I+turn+coffee+into+code+%E2%98%95;Always+building+something+new+%F0%9F%9A%80" alt="Typing SVG" />
-  </a>
-</div>
-
-<br/>
-
-<!-- Badges -->
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=Profile%20Views&color=0e75b6&style=for-the-badge)
-[![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&logo=github&color=2c5364)](https://github.com/YOUR_USERNAME?tab=followers)
-[![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?label=Stars&style=for-the-badge&logo=github&color=2c5364)](https://github.com/YOUR_USERNAME?tab=repositories)
+# Aravind Vinod
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
-[![Twitter](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/YOUR_HANDLE)
-[![Portfolio](https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=googlechrome&logoColor=white)](https://your-site.com)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
+**AI · Data · Machine Learning**
+
+Building and experimenting with LLMs, simulations and automation in Python.
+
+[![GitHub](https://img.shields.io/badge/GitHub-aaarrvind-181717?style=flat-square&logo=github)](https://github.com/aaarrvind)
+![Profile Views](https://komarev.com/ghpvc/?username=aaarrvind&label=views&color=555555&style=flat-square)
+[![Followers](https://img.shields.io/github/followers/aaarrvind?style=flat-square&logo=github&color=555555)](https://github.com/aaarrvind?tab=followers)
+
+<!-- Add links when you're ready, e.g.:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
+[![Email](https://img.shields.io/badge/Email-444?style=flat-square&logo=gmail&logoColor=white)](mailto:you@example.com)
+-->
 
 </div>
 
 ---
 
-## 👋 About Me
+## About
 
-```js
-const me = {
-  name: "Your Name",
-  role: "Full-Stack Developer",
-  location: "Dubai, UAE 🇦🇪",
-  currentlyBuilding: "An awesome project that does X",
-  currentlyLearning: ["Rust", "System Design", "AI / LLM apps"],
-  askMeAbout: ["Web dev", "APIs", "Automation", "Open source"],
-  funFact: "I debug better after midnight 🌙",
-};
-```
-
-- 🔭 Currently working on **[Project Name](https://github.com/YOUR_USERNAME/project)**
-- 🌱 Learning **Rust** and **system design**
-- 🤝 Looking to collaborate on **open-source projects**
-- 💬 Ask me about **JavaScript, Python, cloud and APIs**
-- ⚡ Fun fact: **I automate things I could do manually in 5 minutes... in 5 hours**
+- 🧠 Working on **LLM tooling, data analysis and simulation**
+- 🌱 Exploring **model compression and efficient inference** (contributing around vLLM / llm-compressor)
+- ⚙️ I like automating things end to end, from data pipelines to race-event workflows
+- 📊 I learn by simulating: Monte Carlo, convergence plots, and statistics from first principles
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
-**Languages**
-
-<img src="https://skillicons.dev/icons?i=js,ts,py,go,rust,java,cpp,bash&theme=dark" alt="languages" />
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,vue,tailwind,html,css,sass,figma&theme=dark" alt="frontend" />
-
-**Backend & Databases**
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,django,postgres,mongodb,redis,graphql&theme=dark" alt="backend" />
-
-**DevOps & Tools**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,gcp,linux,git,github,githubactions,vscode,vim&theme=dark" alt="tools" />
+<img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,pandas,numpy,jupyter,fastapi,docker,git,github,linux,html,css,js&theme=light" alt="tech stack" />
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
+## Featured Projects
+
+| Project | What it is | Stack |
+| --- | --- | --- |
+| [**RouteWise**](https://github.com/aaarrvind/RouteWise) | Route-focused web project | ![HTML](https://img.shields.io/badge/-HTML-E34F26?style=flat-square&logo=html5&logoColor=white) |
+| [**f1-race-event-automation**](https://github.com/aaarrvind/f1-race-event-automation) | Automating Formula 1 race event workflows | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**law-of-large-numbers-simulation**](https://github.com/aaarrvind/law-of-large-numbers-simulation) | Coin-flip and Monte Carlo π simulations with convergence plots | ![Jupyter](https://img.shields.io/badge/-Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white) |
+| [**fileSharing**](https://github.com/aaarrvind/fileSharing) | File sharing utility | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
+| [**llm-compressor**](https://github.com/aaarrvind/llm-compressor) | Fork of vllm-project/llm-compressor: compression algorithms for LLM deployment with vLLM | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) |
 
 <div align="center">
 
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true" alt="stats" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="top languages" />
-
-<img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true" alt="streak" />
+[![RouteWise](https://github-readme-stats.vercel.app/api/pin/?username=aaarrvind&repo=RouteWise&theme=default&hide_border=true)](https://github.com/aaarrvind/RouteWise)
+[![f1-race-event-automation](https://github-readme-stats.vercel.app/api/pin/?username=aaarrvind&repo=f1-race-event-automation&theme=default&hide_border=true)](https://github.com/aaarrvind/f1-race-event-automation)
 
 </div>
 
 ---
 
-## 🏆 Trophies
+## GitHub Stats
 
 <div align="center">
 
-[![trophies](https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&margin-w=12&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=aaarrvind&show_icons=true&theme=default&hide_border=true&count_private=true" alt="stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aaarrvind&layout=compact&theme=default&hide_border=true" alt="top languages" />
+
+<img src="https://streak-stats.demolab.com?user=aaarrvind&theme=default&hide_border=true" alt="streak" />
 
 </div>
 
 ---
 
-## 🚀 Featured Projects
-
-<table>
-  <tr>
-    <td width="50%">
-
-### 🔹 [Project One](https://github.com/YOUR_USERNAME/project-one)
-A short, punchy description of what it does and why it matters.
-
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/project-one?style=flat-square)
-
-    </td>
-    <td width="50%">
-
-### 🔹 [Project Two](https://github.com/YOUR_USERNAME/project-two)
-Another project. Mention the problem it solves or a cool number (users, speed, etc).
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME/project-two?style=flat-square)
-
-    </td>
-  </tr>
-</table>
-
-Or use auto-updating pinned cards:
+## Trophies
 
 <div align="center">
 
-[![Repo 1](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=project-one&theme=tokyonight&hide_border=true)](https://github.com/YOUR_USERNAME/project-one)
-[![Repo 2](https://github-readme-stats.vercel.app/api/pin/?username=YOUR_USERNAME&repo=project-two&theme=tokyonight&hide_border=true)](https://github.com/YOUR_USERNAME/project-two)
+[![trophies](https://github-profile-trophy.vercel.app/?username=aaarrvind&theme=flat&no-frame=true&no-bg=true&margin-w=10&column=7)](https://github.com/ryo-ma/github-profile-trophy)
 
 </div>
 
 ---
 
-## 📈 Contribution Graph
+## Activity
 
 <div align="center">
 
-[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
+[![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=aaarrvind&theme=minimal&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 <!--
-  Optional: create .github/workflows/snake.yml using Platane/snk
-  (https://github.com/Platane/snk) and it will generate this image daily.
+  Contribution snake: add the Platane/snk workflow at .github/workflows/snake.yml
+  (https://github.com/Platane/snk). It publishes the image to the `output` branch.
 -->
-<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
+<img src="https://raw.githubusercontent.com/aaarrvind/aaarrvind/output/github-contribution-grid-snake.svg" alt="contribution snake" />
 
 </div>
-
----
-
-## ✍️ Latest Blog Posts / Writing
-
-<!-- Optional: use https://github.com/gautamkrishnar/blog-post-workflow to auto-fill this -->
-<!-- BLOG-POST-LIST:START -->
-- 📝 [Your first post title](https://your-site.com/blog/post-1)
-- 📝 [Your second post title](https://your-site.com/blog/post-2)
-<!-- BLOG-POST-LIST:END -->
-
----
-
-## 💬 Quote of the Moment
-
-<div align="center">
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-
-I'm always open to interesting conversations, collaborations, and new ideas.
-**Got a project in mind? Say hi!** 👇
-
-[![Email Me](https://img.shields.io/badge/Email_Me-you%40example.com-0f2027?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
-
-</div>
-
-<!-- Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f2027&height=120&section=footer" alt="footer" />
