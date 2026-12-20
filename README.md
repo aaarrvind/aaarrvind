@@ -21,10 +21,10 @@ Building with LLMs, NLP and data pipelines in Python.
 
 ## About
 
-- 🧠 Working on **LLM tooling, NLP and retrieval (RAG)**
-- 🛰️ Turning raw data into decisions, from satellite imagery to product analytics
-- 🌱 Exploring **model compression and efficient inference** with vLLM
-- 📊 I learn by simulating: Monte Carlo, convergence, statistics from first principles
+- Working on **LLM tooling, NLP and retrieval (RAG)**
+- Turning raw data into decisions, from satellite imagery to product analytics
+- Exploring **model compression and efficient inference** with vLLM
+- I learn by simulating: Monte Carlo, convergence, statistics from first principles
 
 ---
 
