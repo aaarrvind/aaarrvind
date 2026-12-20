@@ -21,10 +21,10 @@ Building and experimenting with LLMs, simulations and automation in Python.
 
 ## About
 
-- 🧠 Working on **LLM tooling, data analysis and simulation**
-- 🌱 Exploring **model compression and efficient inference** (contributing around vLLM / llm-compressor)
-- ⚙️ I like automating things end to end, from data pipelines to race-event workflows
-- 📊 I learn by simulating: Monte Carlo, convergence plots, and statistics from first principles
+- Working on **LLM tooling, data analysis and simulation**
+- Exploring **model compression and efficient inference** (contributing around vLLM / llm-compressor)
+- I like automating things end to end, from data pipelines to race-event workflows
+- I learn by simulating: Monte Carlo, convergence plots, and statistics from first principles
 
 ---
 
